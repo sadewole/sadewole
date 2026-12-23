@@ -3,7 +3,7 @@
 - 💼 Senior Fullstack Web and Mobile Engineer, Cloud Engineer, Community Lead + Mentor, and Open Sourcerer.
 - 👨🏼‍💻 Currently speak TypeScript and Golang. Experienced working with ReactJS, Vue, React Native, NestJS, Docker, Kubernetes and GCP.
 - ✍🏻 I also write technical articles. You can read my latest articles here: [medium](https://samador9.medium.com/)
-- Open-sourcer & maintainer of production-used NPM packages: [Google Places Core](https://www.npmjs.com/package/google-places-core), [React Native
+- Open-sourcerer & maintainer of production-used NPM packages: [Google Places Core](https://www.npmjs.com/package/google-places-core), [React Native
 Toastee](https://www.npmjs.com/package/react-native-toastee), [Antigravity Sync](https://open-vsx.org/extension/samador/antigravity-settings-sync), [Keynote](https://github.com/sadewole/keynote-mac)
 
 #### Stats:
